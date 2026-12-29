@@ -197,18 +197,10 @@ a { color: var(--blue); text-underline-offset: .2em; }
 .job-roles ul li::marker, .case-body ul li::marker { color: var(--blue); }
 
 /* ---------- Education ---------- */
-.credentials { margin-top: 44px; border: 1px solid #c9ced9; }
-.credential { display: grid; grid-template-columns: 1fr 2fr; }
-.credential + .credential { border-top: 1px solid #c9ced9; }
-.credential-side { padding: 28px 32px; background: var(--navy); color: var(--on-navy); }
-.credential + .credential .credential-side { box-shadow: 0 -1px var(--navy-line); }
-.credential-side h3 { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 4px solid var(--yellow); color: var(--white); }
-.credential-side strong { display: block; font: 650 1.75rem/1.25 var(--heading); letter-spacing: -.02em; color: var(--white); }
-.records { align-self: center; padding: 12px 40px; }
-.records li { display: grid; grid-template-columns: 8.5em 1fr; gap: 4px 20px; padding-block: 16px; }
-.records li + li { border-top: 1px solid var(--grey); }
-.records .when { line-height: 1.55; }
-.records strong { display: block; color: var(--navy); line-height: 1.4; }
+.education-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 44px; }
+.education-grid h3 { padding-bottom: 12px; border-bottom: 2px solid var(--navy); }
+.records li { display: grid; gap: 2px; padding-block: 18px; border-bottom: 1px solid var(--grey); }
+.records strong { color: var(--navy); line-height: 1.4; }
 
 /* ---------- Contact ---------- */
 .contact { padding-top: clamp(72px, 9vw, 120px); background: var(--navy); color: var(--on-navy); }
@@ -242,7 +234,7 @@ html:has(.case[open]) { overflow: hidden; }
   .nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 24px 24px; background: var(--navy); }
   .nav.is-open { display: flex; }
   .nav a { padding-block: 13px; border-bottom: 1px solid var(--navy-line); }
-  .hero-grid, .about-grid, .job, .contact-grid, .credential { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid, .about-grid, .job, .contact-grid, .education-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-grid { min-height: 0; gap: 0; }
   .hero-text { padding-block: 56px 24px; }
   .hero-photo { width: min(400px, 88%); }
@@ -271,9 +263,6 @@ html:has(.case[open]) { overflow: hidden; }
   .job-side { padding: 24px 20px; }
   .job-roles { padding: 24px 20px 28px 28px; }
   .job-roles > li { padding-left: 24px; }
-  .credential-side { padding: 22px 20px; }
-  .records { padding: 6px 20px; }
-  .records li { grid-template-columns: minmax(0, 1fr); }
   .case-bar, .case-body { padding-inline: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
