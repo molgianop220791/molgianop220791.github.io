@@ -349,7 +349,7 @@
           <div>
             <h3>Study</h3>
             <ul class="records">
-              <li><span class="when">2026 to present</span><strong>Full Stack AI-Enabled Data Analytics and Engineering Program</strong><span>Emergi Mentors, Australia</span></li>
+              <li class="has-certificate"><span class="when">2026 to present</span><strong>Full Stack AI-Enabled Data Analytics and Engineering Program</strong><span>Emergi Mentors, Australia</span><button class="certificate" type="button" data-dialog="certificate-emergi" aria-label="View certificate: Full Stack AI-Enabled Data Analytics and Engineering Program"><img src="assets/images/certificate-emergi.webp" width="1600" height="971" loading="lazy" alt="">View</button></li>
               <li><span class="when">2016 to 2018</span><strong>Bachelor of Applied Accounting</strong><span>Polytechnic of State Finance STAN, Indonesia. GPA 3.84/4.00, Best Graduate 2017/2018</span></li>
               <li><span class="when">2009 to 2012</span><strong>Diploma of Accounting</strong><span>State College of Accountancy (STAN), Indonesia</span></li>
             </ul>
@@ -357,14 +357,14 @@
           <div>
             <h3>Certifications in progress</h3>
             <ul class="records">
-              <li><strong>Power BI Data Analyst Associate</strong><span>Microsoft PL-300</span></li>
-              <li><strong>Fabric Data Engineer Associate</strong><span>Microsoft DP-700</span></li>
+              <li class="has-certificate"><strong>Power BI Data Analyst Associate</strong><span>Microsoft PL-300</span><span class="certificate is-empty"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4 4h16v11H4zM7.500 8h9M7.500 11h5M15 15v5l1.500-1.200L18 20v-5"/></svg>In progress</span></li>
+              <li class="has-certificate"><strong>Fabric Data Engineer Associate</strong><span>Microsoft DP-700</span><span class="certificate is-empty"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4 4h16v11H4zM7.500 8h9M7.500 11h5M15 15v5l1.500-1.200L18 20v-5"/></svg>In progress</span></li>
             </ul>
           </div>
           <div>
             <h3>Awards, writing and speaking</h3>
             <ul class="records">
-              <li><span class="when">2017</span><strong>First place (Gold), Accounting Competition Indonesia</strong><span>CPA Australia, team award</span></li>
+              <li class="has-certificate"><span class="when">2017</span><strong>First place (Gold), Accounting Competition Indonesia</strong><span>CPA Australia, team award</span><button class="certificate" type="button" data-dialog="certificate-gold" aria-label="View certificate: First place (Gold), Accounting Competition Indonesia"><img src="assets/images/certificate-cpa-gold.webp" width="1131" height="1600" loading="lazy" alt="">View</button></li>
               <li><span class="when">2019</span><strong><a href="https://doi.org/10.21787/jbp.11.2019.1-13" target="_blank" rel="noopener">Village Fund Reform: A Proposal for More Equitable Allocation Formula</a></strong><span>Lead author, Jurnal Bina Praja</span></li>
               <li><span class="when">2024</span><strong>Speaker and mentor, State Budget public outreach</strong><span>Ministry of Finance, Indonesia</span></li>
             </ul>
@@ -401,6 +401,26 @@
       </footer>
     </section>
   </main>
+
+  <!-- CERTIFICATE: EMERGI MENTORS -->
+  <dialog class="case" id="certificate-emergi" aria-labelledby="certificate-emergi-title">
+    <div class="case-bar"><span>Certificate</span><button type="button" data-close>Close</button></div>
+    <div class="case-body">
+      <h2 id="certificate-emergi-title" tabindex="-1">Full Stack AI-Enabled Data Analytics and Engineering Program</h2>
+      <p>Emergi Mentors, Australia. Training component completed December 2026.</p>
+      <img src="assets/images/certificate-emergi.webp" width="1600" height="971" loading="lazy" alt="Emergi Mentors certificate of completion for the training component of the Full Stack AI-Enabled Data Analytics and Engineering Program, Muhammad Olgiano Paellorisky, 22 December 2026">
+    </div>
+  </dialog>
+
+  <!-- CERTIFICATE: CPA AUSTRALIA GOLD -->
+  <dialog class="case" id="certificate-gold" aria-labelledby="certificate-gold-title">
+    <div class="case-bar"><span>Certificate</span><button type="button" data-close>Close</button></div>
+    <div class="case-body">
+      <h2 id="certificate-gold-title" tabindex="-1">First place (Gold), Accounting Competition Indonesia 2017</h2>
+      <p>CPA Australia. Team award.</p>
+      <img src="assets/images/certificate-cpa-gold.webp" width="1131" height="1600" loading="lazy" alt="CPA Australia certificate: Gold, Accounting Competition 2017 Indonesia, first place winner, Muhammad Olgiano Paellorisky, PKN STAN, 18 May 2017">
+    </div>
+  </dialog>
 
   <!-- CASE STUDY: BANKSIA -->
   <dialog class="case" id="case-banksia" aria-labelledby="case-banksia-title">
