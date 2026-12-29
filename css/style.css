@@ -161,7 +161,7 @@ a { color: var(--blue); text-underline-offset: .2em; }
 /* ---------- Experience ---------- */
 .experience { background: var(--grey); }
 .job { display: grid; grid-template-columns: 1fr 2fr; margin-top: 44px; background: var(--white); }
-.job + .job { margin-top: 0; }
+.job + .job { margin-top: 32px; }
 .job-side { padding: 32px; background: var(--navy); color: var(--on-navy); }
 .job-side > div { container-type: inline-size; position: sticky; top: calc(var(--header-height) + 32px); }
 .job-side h3 { font-size: 1.6rem; line-height: 1.2; color: var(--white); }
@@ -177,12 +177,6 @@ a { color: var(--blue); text-underline-offset: .2em; }
 .job-roles > li:last-child { padding-bottom: 0; }
 .job-roles > li::before { content: ""; position: absolute; left: -8px; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--blue); }
 .job-roles > .is-present::before { background: var(--yellow); box-shadow: 0 0 0 3px var(--navy); }
-/* The timeline runs on from one employer to the next. */
-.job:not(:last-child) .job-roles { padding-bottom: 0; }
-.job:not(:last-child) .job-roles > li:last-child { padding-bottom: 32px; }
-.job + .job .job-roles { padding-top: 0; }
-.job + .job .job-roles > li:first-child { padding-top: 32px; }
-.job + .job .job-roles > li:first-child::before { top: 39px; }
 .job-roles h4 { margin-top: 2px; font: 650 1.25rem/1.35 var(--heading); color: var(--navy); }
 .result { margin-top: 36px; }
 .result > p:first-child { margin-bottom: 14px; font-weight: 600; color: var(--white); }
